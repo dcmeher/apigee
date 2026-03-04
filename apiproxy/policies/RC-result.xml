@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8" standalone="yes"?>
+<ResponseCache continueOnError="false" enabled="true" name="RC-result">
+  <DisplayName>RC-result</DisplayName>
+  <CacheKey>
+    <Prefix/>
+    <KeyFragment ref="request.uri" type="string"/>/
+    <KeyFragment ref="apigee.userType" type="string"/>
+    <KeyFragment ref="modified.query" type="string"/>
+    <KeyFragment ref="apigee.webSessionId" type="string"/>
+    <KeyFragment ref="apigee.requestedPage" type="string"/>
+  </CacheKey>
+  <CacheResource>ResponseCachedValue</CacheResource>
+  <Scope>Exclusive</Scope>
+  <ExpirySettings>
+    <ExpiryDate/>
+    <TimeOfDay/>
+    <TimeoutInSeconds ref="">7200</TimeoutInSeconds>
+  </ExpirySettings>
+  <ExcludeErrorResponse>true</ExcludeErrorResponse>
+  <SkipCacheLookup> false </SkipCacheLookup>
+  <SkipCachePopulation>false </SkipCachePopulation>
+</ResponseCache>

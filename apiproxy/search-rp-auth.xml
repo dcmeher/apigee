@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="UTF-8" standalone="yes"?>
+<APIProxy revision="87" name="search-rp">
+  <DisplayName/>
+  <Description/>
+  <CreatedAt>1729388285196</CreatedAt>
+  <LastModifiedAt>1729388285196</LastModifiedAt>
+  <BasePaths>/v1/search-rp</BasePaths>
+  <Policies>
+    <Policy>VA-apikey</Policy>
+    <Policy>Assign-Search-Request</Policy>
+    <Policy>EV-payload</Policy>
+    <Policy>JS-modifyRequest</Policy>
+    <Policy>JS-updateResponse</Policy>
+    <Policy>RC-result</Policy>
+  </Policies>
+  <ProxyEndpoints>
+    <ProxyEndpoint>default</ProxyEndpoint>
+  </ProxyEndpoints>
+  <Resources>
+    <Resource>jsc://modifyRequest.js</Resource>
+    <Resource>jsc://modifyrequestExtra.js</Resource>
+    <Resource>jsc://updateResponse.js</Resource>
+  </Resources>
+  <TargetEndpoints>
+    <TargetEndpoint>default</TargetEndpoint>
+  </TargetEndpoints>
+</APIProxy>

@@ -1,0 +1,47 @@
+<?xml version="1.0" encoding="UTF-8" standalone="yes"?>
+<AssignMessage continueOnError="false" enabled="true" name="Assign-Search-Request">
+  <DisplayName>Assign Search Request</DisplayName>
+  <Set>
+    <Payload>
+      <![CDATA[
+            {
+                "userType": "{apigee.userType}",
+                "query": "{apigee.query}",
+                "pageSize": "{apigee.pageSize}",
+                "offset": "{apigee.offset}",
+                "pageToken": "{apigee.pageToken}",
+                "userPseudoId": "{apigee.webSessionId}",
+                "queryExpansionSpec": {
+                    "condition": "AUTO"
+                },
+                "spellCorrectionSpec": {
+                    "mode": "AUTO"
+                },
+                "contentSearchSpec": {
+                    "summarySpec": {
+                        "summaryResultCount": 5,
+                        "modelSpec": {
+                            "version": "gemini-1.0-pro-001/answer_gen/v1"
+                        },
+                        "ignoreAdversarialQuery": true
+                    },
+                    "snippetSpec": {
+                        "returnSnippet": false
+                    },
+                    "extractiveContentSpec": {
+                        "maxExtractiveAnswerCount": 2
+                    }
+                }
+            }
+            ]]>
+    </Payload>
+  </Set>
+  <Remove>
+    <FormParams>
+      <FormParam name="userType"/>
+    </FormParams>
+    <Payload>
+    </Payload>
+  </Remove>
+  <IgnoreUnresolvedVariables>false</IgnoreUnresolvedVariables>
+</AssignMessage>

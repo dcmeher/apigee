@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="UTF-8" standalone="yes"?>
+<ExtractVariables continueOnError="true" enabled="true" name="EV-payload">
+  <DisplayName>EV-payload</DisplayName>
+  <Properties/>
+  <IgnoreUnresolvedVariables>true</IgnoreUnresolvedVariables>
+  <JSONPayload>
+    <Variable name="userType" Type="string">
+      <JSONPath>$.userType</JSONPath>
+    </Variable>
+    <Variable name="query" Type="string">
+      <JSONPath>$.query</JSONPath>
+    </Variable>
+    <Variable name="pageToken" Type="string">
+      <JSONPath>$.pageToken</JSONPath>
+    </Variable>
+    <Variable name="offset" Type="integer">
+      <JSONPath>$.offset</JSONPath>
+    </Variable>
+    <Variable name="pageSize" Type="integer">
+      <JSONPath>$.pageSize</JSONPath>
+    </Variable>
+    <Variable name="requestedPage" Type="integer">
+      <JSONPath>$.requestedPage</JSONPath>
+    </Variable>
+    <Variable name="webSessionId" Type="string">
+      <JSONPath>$.webSessionId</JSONPath>
+    </Variable>
+  </JSONPayload>
+  <Source clearPayload="false">request</Source>
+  <VariablePrefix>apigee</VariablePrefix>
+</ExtractVariables>
